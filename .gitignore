@@ -1,0 +1,22 @@
+# === Backend (Express server) ===
+server/node_modules/
+server/.env
+server/confidential.env
+server/logs/
+server/*.log
+
+# === Frontend ===
+client/node_modules/
+client/build/
+client/.env
+client/.env.*.local
+
+# === Global ignores ===
+*.log
+.DS_Store
+Thumbs.db
+
+# === Editor/IDE ===
+.vscode/
+.idea/
+*.swp
